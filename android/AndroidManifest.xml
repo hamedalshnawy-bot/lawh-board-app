@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.lawh.board"
+    android:versionCode="45"
+    android:versionName="4.5">
+
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="36" />
+
+    <!-- الإنترنت اختياري تمامًا: لا اتصال إطلاقًا إلا عند ضغط «حصة مباشرة» صراحةً
+         لفتح غرفة اجتماع Jitsi ومشاركة رابطها. كل باقي البرنامج أوفلاين. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:allowBackup="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:supportsRtl="true"
+        android:hardwareAccelerated="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="fullSensor"
+            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <service
+            android:name=".RecService"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection|microphone" />
+        <activity
+            android:name=".PlayActivity"
+            android:exported="false"
+            android:screenOrientation="fullSensor"
+            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout"
+            android:theme="@android:style/Theme.Material.NoActionBar" />
+        <!-- مشاركة الدرس والفيديو: غير مُصدَّر، قراءة فقط، بمنحة مؤقتة من نية المشاركة -->
+        <provider
+            android:name=".ShareProvider"
+            android:authorities="com.lawh.board.share"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>

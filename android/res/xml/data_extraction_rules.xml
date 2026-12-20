@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="vid/" />
+        <exclude domain="file" path="rec/" />
+        <exclude domain="file" path="draft.json" />
+        <exclude domain="sharedpref" path="lawh.xml" />
+        <exclude domain="sharedpref" path="lawh_player.xml" />
+        <exclude domain="sharedpref" path="lawh_rec_session.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="vid/" />
+        <exclude domain="file" path="rec/" />
+        <exclude domain="file" path="draft.json" />
+        <exclude domain="sharedpref" path="lawh.xml" />
+        <exclude domain="sharedpref" path="lawh_player.xml" />
+        <exclude domain="sharedpref" path="lawh_rec_session.xml" />
+    </device-transfer>
+</data-extraction-rules>

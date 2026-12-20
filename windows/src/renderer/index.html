@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>لوح — سبورة الدروس</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="top-group">
+    <button class="tile" id="btnExit" data-i18n-title="خروج"><span class="ic">⎋</span></button>
+    <button class="tile" id="btnUndo" data-i18n-title="تراجع"><span class="ic">↩</span></button>
+    <button class="tile" id="btnRedo" data-i18n-title="إعادة"><span class="ic">↪</span></button>
+    <button class="tile gold" id="btnSave" data-i18n-title="حفظ الدرس"><span class="ic">💾</span></button>
+  </div>
+  <div id="titleBox">
+    <div id="lessonTitle" data-i18n="درس جديد">درس جديد</div>
+    <div id="pageBadge">صفحة 1 من 1</div>
+  </div>
+  <div class="top-group">
+    <span id="autosaveBadge">● <span data-i18n="لم يُحفظ بعد">لم يُحفظ بعد</span></span>
+    <button class="tile" id="btnPrevPage" title="الصفحة اللي قبل">›</button>
+    <button class="tile" id="btnNextPage" title="الصفحة اللي بعد">‹</button>
+  </div>
+</header>
+
+<aside id="palette">
+  <div id="swatches"></div>
+  <div class="pal-sep"></div>
+  <div id="widths"></div>
+  <div class="pal-sep"></div>
+  <label id="fillToggle" title="تعبئة الشكل"><input type="checkbox" id="chkFill"><span data-i18n="تعبئة">تعبئة</span></label>
+</aside>
+
+<aside id="rail"></aside>
+
+<main id="boardWrap">
+  <canvas id="board" aria-label="سبورة الدرس"></canvas>
+  <div id="zoomBadge">التكبير: 100%</div>
+  <div id="modeBadge">الوضع الحالي: قلم</div>
+  <div id="timerBadge" hidden></div>
+  <div id="selBar" hidden>
+    <button id="selDelete" title="حذف">🗑</button>
+    <button id="selEdit" title="تعديل">✏️</button>
+    <button id="selPlus" title="تكبير">＋</button>
+    <button id="selMinus" title="تصغير">－</button>
+  </div>
+  <div id="celebrateLayer"></div>
+  <div id="blackScreen" hidden><span data-i18n="اضغط في أي مكان للرجوع">اضغط في أي مكان للرجوع</span></div>
+  <div id="magnifier" hidden>
+    <div id="magLens"><canvas id="magCanvas" width="260" height="260"></canvas></div>
+    <div id="magHandle" title="اسحب من الدراع"></div>
+    <button id="magClose" title="إغلاق">✕</button>
+  </div>
+</main>
+
+<nav id="dock"></nav>
+
+<div id="sheet" hidden>
+  <div id="sheetHead"><span id="sheetTitle"></span><button id="sheetClose">✕</button></div>
+  <div id="sheetGrid"></div>
+</div>
+
+<div id="modalBack" hidden><div id="modal" role="dialog" aria-modal="true"></div></div>
+<div id="toast" hidden></div>
+<input type="file" id="filePick" hidden>
+
+<script src="../shared/logic.js"></script>
+<script src="../../assets/quran.js"></script>
+<script src="i18n.js"></script>
+<script src="sounds.js"></script>
+<script src="../../node_modules/pdfjs-dist/build/pdf.min.js"></script>
+<script src="labs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+Lawh — Third-party licenses and content provenance
+====================================================
+
+1) Amiri Quran font (assets/AmiriQuran.ttf)
+   License: SIL Open Font License 1.1 (OFL-1.1).
+   The font may be used, studied, modified and redistributed under OFL 1.1,
+   provided it is not sold by itself and this notice is kept.
+   Full text: https://openfontlicense.org
+   SHA-256 of bundled file:
+   e2a47644762d16bdfb6d33e0d8db8c6ff30beae84150ef5a705316bbd829455c
+
+2) Material Symbols icons (vector paths embedded in LawhView.java)
+   License: Apache License 2.0.
+   Copyright Google LLC. Licensed under the Apache License, Version 2.0;
+   you may not use this file except in compliance with the License.
+   Full text: https://www.apache.org/licenses/LICENSE-2.0
+
+3) Quran text (assets/quran.json)
+   Contents verified structurally in review: 114 surahs, 6,236 verses, no empty verses.
+   SHA-256 of bundled file:
+   475e0df9f520ba5727c11d9c15e5afff0d8a8d8c5d4a5e49af7d0ac17443e073
+   IMPORTANT / تنبيه: the original source of this text file was not documented
+   in the 3.6 package. Before public release, the owner must record the exact
+   source (e.g. Tanzil / King Fahd Complex / other) and verify the text
+   character-by-character against that trusted reference, then update this file.
+   مصدر نص القرآن لم يكن موثقًا في حزمة 3.6 — قبل النشر العام يجب توثيق المصدر
+   الدقيق والتحقق الحرفي مقابل مرجع موثوق وتحديث هذا الملف.
+
+4) Lawh application code
+   Copyright its owner. All rights reserved unless the owner states otherwise.

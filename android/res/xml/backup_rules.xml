@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- النسخ السحابي: الدروس فقط. الصوت والفيديو وأسماء الطلاب والمسودة مستثناة صراحة -->
+<full-backup-content>
+    <exclude domain="file" path="vid/" />
+    <exclude domain="file" path="rec/" />
+    <exclude domain="file" path="draft.json" />
+    <exclude domain="sharedpref" path="lawh.xml" />
+    <exclude domain="sharedpref" path="lawh_player.xml" />
+    <exclude domain="sharedpref" path="lawh_rec_session.xml" />
+    <exclude domain="cache" path="." />
+</full-backup-content>

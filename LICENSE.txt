@@ -1,0 +1,42 @@
+لوح (Lawh) — ترخيص الاستخدام
+Lawh Board — License
+====================================
+
+المطوّر: محاسب حامد الشناوي.
+هذا البرنامج مجاني بالكامل، رحمة وصدقة جارية على روح والده أحمد المنزلاوي
+رحمه الله، ادعوا له بالرحمة والمغفرة.
+
+شروط الاستخدام:
+- الاستخدام مجاني للكل، للأفراد والمعلمين والمدارس، دون أي مقابل.
+- يجب ذكر اسم المطوّر «محاسب حامد الشناوي» عند الاستخدام أو النقل أو
+  الاقتباس أو إعادة النشر، والحفاظ على عبارة الصدقة الجارية أعلاه.
+- ممنوع بيع هذا البرنامج أو أي نسخة معدّلة منه.
+- ممنوع نسبة البرنامج أو أي جزء منه لغير مطوّره، أو ادّعاء ملكيته.
+- جميع الحقوق الأخرى محفوظة للمطوّر.
+- البرنامج يُقدَّم كما هو دون أي ضمان؛ الاستخدام على مسؤولية المستخدم.
+
+مكونات خارجية (تفاصيلها في android/LICENSES.txt وwindows/LICENSES.txt):
+- خط Amiri Quran: رخصة SIL Open Font License 1.1.
+- أيقونات Material Symbols: رخصة Apache 2.0 (Google LLC).
+- نص القرآن المضمّن: انظر تنبيه توثيق المصدر في LICENSES.txt.
+
+Developer: Accountant Hamed El-Shenawy.
+This program is completely free, an ongoing charity (sadaqah jariyah) for the
+soul of his father, Ahmed El-Manzalawy — may God have mercy on him. Please
+remember him in your prayers.
+
+Terms of use:
+- Free for everyone to use, individuals, teachers, and schools, at no cost.
+- The developer's name, "Accountant Hamed El-Shenawy", must be credited when
+  using, copying, quoting, or redistributing this program, and the charity
+  dedication above must be preserved.
+- Selling this program or any modified version of it is prohibited.
+- Attributing this program, or any part of it, to anyone other than its
+  developer, or claiming ownership of it, is prohibited.
+- All other rights are reserved by the developer.
+- The program is provided "as is" without any warranty; use is at your own risk.
+
+Third-party components (details in android/LICENSES.txt and windows/LICENSES.txt):
+- Amiri Quran font: SIL Open Font License 1.1.
+- Material Symbols icons: Apache License 2.0 (Google LLC).
+- Embedded Quran text: see the source-documentation note in LICENSES.txt.
